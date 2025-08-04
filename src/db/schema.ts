@@ -22,7 +22,7 @@ export const users = pgTable('users', {
 export const decks = pgTable('decks', {
   id: serial('id').primaryKey(),
   userId: text('user_id')
-    .notNull()
+    //.notNull()
     .references(() => users.id, { onDelete: 'cascade' }),
   name: text('name').notNull(),
   description: text('description'),
